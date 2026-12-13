@@ -6,9 +6,6 @@
 
 > 行到水穷处，坐看云起时。
 
-[![技术博客](https://img.shields.io/badge/技术博客-xtpeach.com-2b6cb0?style=flat-square&logo=blogger&logoColor=white)](https://www.xtpeach.com)
-[![个人网站](https://img.shields.io/badge/个人网站-xuanido.com-2f855a?style=flat-square&logo=googlechrome&logoColor=white)](https://www.xuanido.com)
-
 </div>
 
 ---
