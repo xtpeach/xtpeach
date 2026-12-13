@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="月下山峦" />
+  <img src="assets/fanren.jpg" width="100%" alt="凡人修仙传" />
 </div>
 
 <div align="center">
