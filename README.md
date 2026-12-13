@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="月下山峦" />
+</div>
+
+<div align="center">
 
 ### Hi there，我是 xtpeach 👋
 
@@ -6,7 +10,15 @@
 
 > 行到水穷处，坐看云起时。
 
+**「 念头通达 · 道心圆满 」**
+
 </div>
+
+---
+
+## 🌙 爱好
+
+- 📖 **《凡人修仙传》** —— 仙路漫漫，念头通达，道心圆满。
 
 ---
 
