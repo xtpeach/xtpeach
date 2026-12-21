@@ -9,6 +9,8 @@
 写 Java 后端，也折腾基础设施和效率工具
 
 > 行到水穷处，坐看云起时。
+>
+> 科学的尽头是修仙。
 
 **「 念头通达 · 道心圆满 」**
 
@@ -55,6 +57,7 @@
 
 | 项目 | 做什么 | 技术 |
 | --- | --- | --- |
+| [tiny-series 门户](https://xtpeach.github.io/tiny-series/) | 🌐 tiny 系列集群门户站（在线访问） | Vue · TypeScript · Tailwind |
 | [tiny-file](https://github.com/xtpeach/tiny-file) | 在线文件管理与网盘系统，支持多存储源与在线预览 | Spring Boot · MyBatis-Plus · MySQL |
 | [tiny-file-vue](https://github.com/xtpeach/tiny-file-vue) | tiny-file 的前端（用户前台 + 管理后台） | Vue · JavaScript |
 | [tiny-id](https://github.com/xtpeach/tiny-id) | 分布式 ID 生成器 | Spring Boot · Nacos |
